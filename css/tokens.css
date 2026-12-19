@@ -1,36 +1,27 @@
-/* Design Tokens */
 :root {
-  /* Surfaces */
-  --bg-base: #07090d;
-  --bg-surface: rgba(13, 17, 24, 0.72);
-  --bg-surface-strong: rgba(15, 20, 29, 0.92);
-  --bg-hover: rgba(24, 32, 46, 0.85);
+  --bg-base: #090a0c;
+  --bg-surface: rgba(12, 14, 18, 0.55);
+  --bg-surface-strong: rgba(12, 14, 18, 0.96);
+  --bg-hover: rgba(255, 255, 255, 0.03);
 
-  /* Borders */
-  --border-subtle: rgba(148, 163, 184, 0.14);
-  --border-accent: rgba(94, 234, 212, 0.35);
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-accent: rgba(255, 255, 255, 0.35);
 
-  /* Text */
-  --text-primary: #eef2f7;
-  --text-secondary: #9aa7b8;
-  --text-muted: #64748b;
+  --text-primary: #f1f3f5;
+  --text-secondary: #98a0ad;
+  --text-muted: #5c6470;
 
-  /* Accents */
-  --accent: #5eead4;
-  --accent-dim: rgba(94, 234, 212, 0.12);
-  --accent-blue: #60a5fa;
+  --accent: #f1f3f5;
+  --accent-dim: rgba(255, 255, 255, 0.08);
 
-  /* Typography */
   --font-sans: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
-  /* Layout */
   --container-max: 1120px;
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
   --header-height: 68px;
 
-  /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
