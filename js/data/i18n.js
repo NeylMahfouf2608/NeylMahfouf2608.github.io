@@ -124,6 +124,7 @@ export const UI_STRINGS = {
 export const EXPERIENCE_DATA = [
     {
         period: 'Jun 2026 — Aug 2026',
+        logo: './assets/logos/tree-studio.png',
         org: 'Tree Studio',
         role: {
             en: 'Gameplay Prototype Programmer Intern (Sole Programmer)',
@@ -139,6 +140,7 @@ export const EXPERIENCE_DATA = [
     {
         period: 'Jan 2026 — Jul 2026',
         org: 'GDevelop',
+        logo: './assets/logos/tree-studio.png',
         role: {
             en: 'Software Engineer Intern — Engine & Graphics',
             fr: 'Stagiaire Software Engineer — Moteur & Graphique',
@@ -152,6 +154,7 @@ export const EXPERIENCE_DATA = [
     },
     {
         period: 'Jun 2025 — Aug 2025',
+        logo: './assets/logos/tree-studio.png',
         org: 'AwareCorp | TakeOff',
         role: {
             en: 'Gameplay Prototype Programmer Intern',
@@ -166,6 +169,7 @@ export const EXPERIENCE_DATA = [
     },
     {
         period: '2015 — 2021',
+        logo: './assets/logos/tree-studio.png',
         org: 'Lena Situations / Hotel Mahfouf',
         role: {
             en: 'Video Director, Photographer & Technical Consultant',
@@ -184,6 +188,7 @@ export const EDUCATION_DATA = [
     {
         period: '2025 — 2027',
         org: 'CNAM-ENJMIN (Angoulême, France)',
+        logo: './assets/logos/tree-studio.png',
         role: {
             en: "Master's Degree — Game Programming",
             fr: 'Master en Programmation Appliquée au Jeu Vidéo',
@@ -198,6 +203,7 @@ export const EDUCATION_DATA = [
     {
         period: '2021 — 2025',
         org: 'Creajeux (Nîmes, France)',
+        logo: './assets/logos/tree-studio.png',
         role: {
             en: "Bachelor's Degree (RNCP 6) — Specialized Game Programming",
             fr: 'Licence en Programmation Spécialisée Jeu Vidéo (RNCP 6 | Bac+3/4)',
@@ -211,6 +217,7 @@ export const EDUCATION_DATA = [
     },
     {
         period: '2015 — Present',
+        logo: './assets/logos/tree-studio.png',
         org: 'Herobrine.fr (25,000 members | 38-person team)',
         role: {
             en: 'Project Lead & Narrative Producer (Non-Profit)',
