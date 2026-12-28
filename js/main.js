@@ -151,9 +151,20 @@ function renderTimelineList(container, items) {
             (item) => `
       <article class="panel timeline-item">
         <div class="timeline-period">${escapeHtml(item.period)}</div>
-        <div>
-          <h3 class="timeline-role">${escapeHtml(item.role[state.lang])}</h3>
-          <div class="timeline-org">${escapeHtml(item.org)}</div>
+        <div class="timeline-content">
+          <div class="timeline-head">
+            ${item.logo
+                    ? `<div class="timeline-logo">
+                     <img src="${escapeHtml(item.logo)}" alt="${escapeHtml(item.org)}" loading="lazy"
+                          onerror="this.parentElement.style.display='none';" />
+                   </div>`
+                    : ''
+                }
+            <div>
+              <h3 class="timeline-role">${escapeHtml(item.role[state.lang])}</h3>
+              <div class="timeline-org">${escapeHtml(item.org)}</div>
+            </div>
+          </div>
           <p class="timeline-desc">${escapeHtml(item.desc[state.lang])}</p>
         </div>
       </article>
@@ -161,7 +172,6 @@ function renderTimelineList(container, items) {
         )
         .join('');
 }
-
 function openProjectModal(projectId) {
     const project = PROJECTS.find((p) => p.id === projectId);
     if (!project) return;
