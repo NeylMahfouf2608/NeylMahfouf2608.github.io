@@ -3,7 +3,7 @@ export const PROJECTS = [
     id: 'arcueid',
     category: 'graphics',
     year: '2026',
-    title: 'arcueid -C++20 DirectX 12 Engine',
+    title: 'arcueid — C++20 DirectX 12 Engine',
     metrics: ['C++20 / DX12', 'Bindless Descriptors', 'GPU Particles', 'Ciel Benchmarks'],
     tags: ['C++20', 'DirectX 12', 'HLSL', 'Custom Allocators', 'CMake'],
     summary: {
@@ -50,25 +50,25 @@ media: [
     {
       src: './assets/captures/arcueid-01.png',
       caption: {
-        en: 'Bindless DirectX 12 viewport -GPU particle pass',
-        fr: 'Viewport DirectX 12 bindless -passe de particules GPU',
-        jp: 'Bindless DirectX 12 ビューポート -GPUパーティクルパス',
+        en: 'Bindless DirectX 12 viewport — GPU particle pass',
+        fr: 'Viewport DirectX 12 bindless — passe de particules GPU',
+        jp: 'Bindless DirectX 12 ビューポート — GPUパーティクルパス',
       },
     },
     {
       src: './assets/captures/arcueid-02.png',
       caption: {
-        en: 'RenderDoc capture -Descriptor heap & indirect draw',
-        fr: 'Capture RenderDoc -Descriptor heap & indirect draw',
-        jp: 'RenderDoc キャプチャ -ディスクリプタヒープ＆Indirect Draw',
+        en: 'RenderDoc capture — Descriptor heap & indirect draw',
+        fr: 'Capture RenderDoc — Descriptor heap & indirect draw',
+        jp: 'RenderDoc キャプチャ — ディスクリプタヒープ＆Indirect Draw',
       },
     },
     {
       src: './assets/captures/arcueid-03.png',
       caption: {
-        en: 'Ciel benchmark suite -Linear vs Arena allocator timings',
-        fr: 'Suite Ciel -Comparatif Linear vs Arena allocator',
-        jp: 'Ciel ベンチマーク -Linear / Arena アロケータ比較',
+        en: 'Ciel benchmark suite — Linear vs Arena allocator timings',
+        fr: 'Suite Ciel — Comparatif Linear vs Arena allocator',
+        jp: 'Ciel ベンチマーク — Linear / Arena アロケータ比較',
       },
     },
   ],
@@ -77,7 +77,7 @@ media: [
     id: 'cpu-pathtracer',
     category: 'graphics',
     year: '2026',
-    title: 'CPU_PathTracer -AVX2 SIMD Renderer',
+    title: 'CPU_PathTracer — AVX2 SIMD Renderer',
     metrics: ['C++17', 'AVX2 8-Wide SIMD', 'Multithreaded', 'Vulkan + ImGui'],
     tags: ['C++17', 'AVX2 Intrinsics', 'Vulkan', 'SDL2', 'Dear ImGui'],
     summary: {
@@ -120,25 +120,25 @@ media: [
     {
       src: './assets/captures/arcueid-01.png',
       caption: {
-        en: 'Bindless DirectX 12 viewport -GPU particle pass',
-        fr: 'Viewport DirectX 12 bindless -passe de particules GPU',
-        jp: 'Bindless DirectX 12 ビューポート -GPUパーティクルパス',
+        en: 'Bindless DirectX 12 viewport — GPU particle pass',
+        fr: 'Viewport DirectX 12 bindless — passe de particules GPU',
+        jp: 'Bindless DirectX 12 ビューポート — GPUパーティクルパス',
       },
     },
     {
       src: './assets/captures/arcueid-02.png',
       caption: {
-        en: 'RenderDoc capture -Descriptor heap & indirect draw',
-        fr: 'Capture RenderDoc -Descriptor heap & indirect draw',
-        jp: 'RenderDoc キャプチャ -ディスクリプタヒープ＆Indirect Draw',
+        en: 'RenderDoc capture — Descriptor heap & indirect draw',
+        fr: 'Capture RenderDoc — Descriptor heap & indirect draw',
+        jp: 'RenderDoc キャプチャ — ディスクリプタヒープ＆Indirect Draw',
       },
     },
     {
       src: './assets/captures/arcueid-03.png',
       caption: {
-        en: 'Ciel benchmark suite -Linear vs Arena allocator timings',
-        fr: 'Suite Ciel -Comparatif Linear vs Arena allocator',
-        jp: 'Ciel ベンチマーク -Linear / Arena アロケータ比較',
+        en: 'Ciel benchmark suite — Linear vs Arena allocator timings',
+        fr: 'Suite Ciel — Comparatif Linear vs Arena allocator',
+        jp: 'Ciel ベンチマーク — Linear / Arena アロケータ比較',
       },
     },
   ],
@@ -147,7 +147,7 @@ media: [
     id: 'asv-tooling',
     category: 'tools',
     year: '2026',
-    title: 'ASV -Unity Custom Editor & Localization Suite',
+    title: 'ASV — Unity Custom Editor & Localization Suite',
     metrics: ['Unity Editor', 'Dialogue Graph', 'Paginated CSV', 'Auto Validation'],
     tags: ['C#', 'Unity Editor', 'UI Toolkit / IMGUI', 'CSV Pipeline'],
     summary: {
@@ -184,25 +184,25 @@ media: [
     {
       src: './assets/captures/arcueid-01.png',
       caption: {
-        en: 'Bindless DirectX 12 viewport -GPU particle pass',
-        fr: 'Viewport DirectX 12 bindless -passe de particules GPU',
-        jp: 'Bindless DirectX 12 ビューポート -GPUパーティクルパス',
+        en: 'Bindless DirectX 12 viewport — GPU particle pass',
+        fr: 'Viewport DirectX 12 bindless — passe de particules GPU',
+        jp: 'Bindless DirectX 12 ビューポート — GPUパーティクルパス',
       },
     },
     {
       src: './assets/captures/arcueid-02.png',
       caption: {
-        en: 'RenderDoc capture -Descriptor heap & indirect draw',
-        fr: 'Capture RenderDoc -Descriptor heap & indirect draw',
-        jp: 'RenderDoc キャプチャ -ディスクリプタヒープ＆Indirect Draw',
+        en: 'RenderDoc capture — Descriptor heap & indirect draw',
+        fr: 'Capture RenderDoc — Descriptor heap & indirect draw',
+        jp: 'RenderDoc キャプチャ — ディスクリプタヒープ＆Indirect Draw',
       },
     },
     {
       src: './assets/captures/arcueid-03.png',
       caption: {
-        en: 'Ciel benchmark suite -Linear vs Arena allocator timings',
-        fr: 'Suite Ciel -Comparatif Linear vs Arena allocator',
-        jp: 'Ciel ベンチマーク -Linear / Arena アロケータ比較',
+        en: 'Ciel benchmark suite — Linear vs Arena allocator timings',
+        fr: 'Suite Ciel — Comparatif Linear vs Arena allocator',
+        jp: 'Ciel ベンチマーク — Linear / Arena アロケータ比較',
       },
     },
   ],
@@ -211,7 +211,7 @@ media: [
     id: 'egg-of-gods',
     category: 'gameplay',
     year: '2026',
-    title: 'EggOfGods -Unreal Engine 5 Systems & Control Rig',
+    title: 'EggOfGods — Unreal Engine 5 Systems & Control Rig',
     metrics: ['Unreal Engine 5', 'C++ & Blueprint', 'Procedural Control Rig'],
     tags: ['C++', 'Unreal Engine 5', 'Control Rig', 'Blueprints', 'Perforce'],
     summary: {
@@ -251,25 +251,25 @@ media: [
     {
       src: './assets/captures/arcueid-01.png',
       caption: {
-        en: 'Bindless DirectX 12 viewport -GPU particle pass',
-        fr: 'Viewport DirectX 12 bindless -passe de particules GPU',
-        jp: 'Bindless DirectX 12 ビューポート -GPUパーティクルパス',
+        en: 'Bindless DirectX 12 viewport — GPU particle pass',
+        fr: 'Viewport DirectX 12 bindless — passe de particules GPU',
+        jp: 'Bindless DirectX 12 ビューポート — GPUパーティクルパス',
       },
     },
     {
       src: './assets/captures/arcueid-02.png',
       caption: {
-        en: 'RenderDoc capture -Descriptor heap & indirect draw',
-        fr: 'Capture RenderDoc -Descriptor heap & indirect draw',
-        jp: 'RenderDoc キャプチャ -ディスクリプタヒープ＆Indirect Draw',
+        en: 'RenderDoc capture — Descriptor heap & indirect draw',
+        fr: 'Capture RenderDoc — Descriptor heap & indirect draw',
+        jp: 'RenderDoc キャプチャ — ディスクリプタヒープ＆Indirect Draw',
       },
     },
     {
       src: './assets/captures/arcueid-03.png',
       caption: {
-        en: 'Ciel benchmark suite -Linear vs Arena allocator timings',
-        fr: 'Suite Ciel -Comparatif Linear vs Arena allocator',
-        jp: 'Ciel ベンチマーク -Linear / Arena アロケータ比較',
+        en: 'Ciel benchmark suite — Linear vs Arena allocator timings',
+        fr: 'Suite Ciel — Comparatif Linear vs Arena allocator',
+        jp: 'Ciel ベンチマーク — Linear / Arena アロケータ比較',
       },
     },
   ],

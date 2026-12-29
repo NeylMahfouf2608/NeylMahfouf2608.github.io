@@ -8,9 +8,9 @@ export const UI_STRINGS = {
         navContact: 'Contact',
         navCv: 'Resume',
         heroStatus: 'Open to Graphics / Engine / Tools Roles',
-        heroTitle: 'Low - Level Graphics,<br />Engine & Tools Engineering.',
+        heroTitle: 'Low-Level Graphics,<br />Engine & Tools Engineering.',
         heroLead:
-            "Master's programming student at CNAM - ENJMIN building hardware - conscious C++20 renderers, SIMD path tracers, and frictionless artist pipelines.",
+            "Master's programming student at CNAM-ENJMIN building hardware-conscious C++20 renderers, SIMD path tracers, and frictionless artist pipelines.",
         heroBtnProjects: 'View Projects',
         heroBtnContact: 'Get in Touch',
         projectsEyebrow: '01 // SELECTED PROJECTS',
@@ -25,7 +25,7 @@ export const UI_STRINGS = {
         eduTitle: 'Degrees & Community',
         stackEyebrow: '04 // CAPABILITIES',
         stackTitle: 'Technical Stack',
-        stackGraphicsTitle: 'Graphics & Low - Level',
+        stackGraphicsTitle: 'Graphics & Low-Level',
         stackEnginesTitle: 'Engines & Tooling',
         stackDebugTitle: 'Profiling & Workflow',
         contactEyebrow: '05 // CONTACT',
@@ -47,10 +47,10 @@ export const UI_STRINGS = {
         navStack: 'Stack',
         navContact: 'Contact',
         navCv: 'CV',
-        heroStatus: 'Disponible  - Stage / Poste Graphics, Engine & Tools',
+        heroStatus: 'Disponible — Stage / Poste Graphics, Engine & Tools',
         heroTitle: 'Rendu Graphique Bas Niveau,<br />Moteurs & Outils.',
         heroLead:
-            "Étudiant en Master Programmation au CNAM - ENJMIN. Je conçois des moteurs C++20 orientés hardware, des path tracers SIMD et des outils de production pensés pour les artistes.",
+            "Étudiant en Master Programmation au CNAM-ENJMIN. Je conçois des moteurs C++20 orientés hardware, des path tracers SIMD et des outils de production pensés pour les artistes.",
         heroBtnProjects: 'Voir les projets',
         heroBtnContact: 'Me contacter',
         projectsEyebrow: '01 // PROJETS SÉLECTIONNÉS',
@@ -77,7 +77,7 @@ export const UI_STRINGS = {
         modalArch: 'Architecture & Points Clés',
         modalCode: 'Extrait technique',
         modalMedia: 'Captures & Benchmarks',
-        modalMediaHint: 'Ajoute tes captures RenderDoc ou vidéos MP4 dans assets/captures/ et référence - les dans js/data/projects.js',
+        modalMediaHint: 'Ajoute tes captures RenderDoc ou vidéos MP4 dans assets/captures/ et référence-les dans js/data/projects.js',
     },
     jp: {
         brandName: 'ねいる まふーふ',
@@ -90,7 +90,7 @@ export const UI_STRINGS = {
         heroStatus: 'グラフィックス・エンジン・ツール開発職 募集中',
         heroTitle: 'ローレベルグラフィックス、<br />エンジン＆ツール開発。',
         heroLead:
-            'CNAM - ENJMIN 修士課程（プログラミング専攻）。C++20 / DirectX 12 レンダラー、AVX2 SIMD パストレーサー、アーティスト向けパイプラインツールを開発しています。',
+            'CNAM-ENJMIN 修士課程（プログラミング専攻）。C++20 / DirectX 12 レンダラー、AVX2 SIMD パストレーサー、アーティスト向けパイプラインツールを開発しています。',
         heroBtnProjects: 'プロジェクトを見る',
         heroBtnContact: 'お問い合わせ',
         projectsEyebrow: '01 // 制作実績',
@@ -123,8 +123,8 @@ export const UI_STRINGS = {
 
 export const EXPERIENCE_DATA = [
     {
-        period: 'Jun 2026  - Aug 2026',
-        logo: './assets/logos/tree - studio.png',
+        period: 'Jun 2026 — Aug 2026',
+        logo: './assets/logos/tree-studio.png',
         org: 'Tree Studio',
         role: {
             en: 'Gameplay Prototype Programmer Intern (Sole Programmer)',
@@ -132,29 +132,29 @@ export const EXPERIENCE_DATA = [
             jp: 'ゲームプレイプロトタイププログラマー（インターン・専任）',
         },
         desc: {
-            en: 'Architected an optimized Unity production pipeline for a 15 - artist team as the sole programmer. Assisted with game design, art direction, and project funding research.',
+            en: 'Architected an optimized Unity production pipeline for a 15-artist team as the sole programmer. Assisted with game design, art direction, and project funding research.',
             fr: 'Mise en place d’une pipeline de production optimisée sur Unity pour une équipe de 15 artistes en tant qu’unique programmeur. Participation à la recherche de game design, de DA et de financement.',
             jp: 'アーティスト15名チームの専任プログラマーとして、Unity上の最適化されたプロトタイプ制作パイプラインを構築。ゲームデザイン・アートディレクション・資金調達リサーチにも参画。',
         },
     },
     {
-        period: 'Jan 2026  - Jul 2026',
+        period: 'Jan 2026 — Jul 2026',
         org: 'GDevelop',
-        logo: './assets/logos/tree - studio.png',
+        logo: './assets/logos/tree-studio.png',
         role: {
-            en: 'Software Engineer Intern  - Engine & Graphics',
-            fr: 'Stagiaire Software Engineer  - Moteur & Graphique',
+            en: 'Software Engineer Intern — Engine & Graphics',
+            fr: 'Stagiaire Software Engineer — Moteur & Graphique',
             jp: 'ソフトウェアエンジニア（インターン・エンジン＆グラフィックス）',
         },
         desc: {
-            en: 'Engine programming on a cross - platform web game engine (C++, JS, TS). Implemented graphics features (shadow mapping, cubemap skybox, custom shaders on a PixiJS/Three.js pipeline), QoL engine improvements, and a generalized save/load system.',
+            en: 'Engine programming on a cross-platform web game engine (C++, JS, TS). Implemented graphics features (shadow mapping, cubemap skybox, custom shaders on a PixiJS/Three.js pipeline), QoL engine improvements, and a generalized save/load system.',
             fr: 'Programmation moteur sur un engine web multiplateforme (C++, JS, TS). Intégration de features graphiques (shadow mapping, skybox cubemap, shaders custom sur une pipeline PixiJS / Three.js), améliorations QoL et système de sauvegarde/chargement généralisé.',
             jp: 'クロスプラットフォームWebゲームエンジン（C++ / JS / TS）のコア開発。PixiJS・Three.jsパイプライン上でのシャドウマッピング、キューブマップスカイボックス、カスタムシェーダー実装および汎用セーブ／ロード機構を開発。',
         },
     },
     {
-        period: 'Jun 2025  - Aug 2025',
-        logo: './assets/logos/tree - studio.png',
+        period: 'Jun 2025 — Aug 2025',
+        logo: './assets/logos/tree-studio.png',
         org: 'AwareCorp | TakeOff',
         role: {
             en: 'Gameplay Prototype Programmer Intern',
@@ -168,8 +168,8 @@ export const EXPERIENCE_DATA = [
         },
     },
     {
-        period: '2015  - 2021',
-        logo: './assets/logos/tree - studio.png',
+        period: '2015 — 2021',
+        logo: './assets/logos/tree-studio.png',
         org: 'Lena Situations / Hotel Mahfouf',
         role: {
             en: 'Video Director, Photographer & Technical Consultant',
@@ -186,13 +186,13 @@ export const EXPERIENCE_DATA = [
 
 export const EDUCATION_DATA = [
     {
-        period: '2025  - 2027',
-        org: 'CNAM - ENJMIN (Angoulême, France)',
-        logo: './assets/logos/tree - studio.png',
+        period: '2025 — 2027',
+        org: 'CNAM-ENJMIN (Angoulême, France)',
+        logo: './assets/logos/tree-studio.png',
         role: {
-            en: "Master's Degree  - Game Programming",
+            en: "Master's Degree — Game Programming",
             fr: 'Master en Programmation Appliquée au Jeu Vidéo',
-            jp: '修士課程  - ゲームプログラミング専攻',
+            jp: '修士課程 — ゲームプログラミング専攻',
         },
         desc: {
             en: 'Graphics, gameplay, and tools programming in C++ and C#. Multidisciplinary studio production using Agile/Scrum methodologies.',
@@ -201,13 +201,13 @@ export const EDUCATION_DATA = [
         },
     },
     {
-        period: '2021  - 2025',
+        period: '2021 — 2025',
         org: 'Creajeux (Nîmes, France)',
-        logo: './assets/logos/tree - studio.png',
+        logo: './assets/logos/tree-studio.png',
         role: {
-            en: "Bachelor's Degree (RNCP 6)  - Specialized Game Programming",
+            en: "Bachelor's Degree (RNCP 6) — Specialized Game Programming",
             fr: 'Licence en Programmation Spécialisée Jeu Vidéo (RNCP 6 | Bac+3/4)',
-            jp: '学士課程（RNCP 6） - ゲームプログラミング専門課程',
+            jp: '学士課程（RNCP 6）— ゲームプログラミング専門課程',
         },
         desc: {
             en: 'Mathematics, computer science, and game programming in Lua, C, C++, and C# with SFML, Unity, and Unreal Engine 5. 2D and 3D team projects (10–15 people).',
@@ -216,17 +216,11 @@ export const EDUCATION_DATA = [
         },
     },
     {
-        period: '2015  - Present',
-        logo: './assets/logos/tree
-        
-        
-        
-        
-        
-        studio.png',
-        org: 'Herobrine.fr (25,000 members | 38 - person team)',
+        period: '2015 — Present',
+        logo: './assets/logos/tree-studio.png',
+        org: 'Herobrine.fr (25,000 members | 38-person team)',
         role: {
-            en: 'Project Lead & Narrative Producer (Non - Profit)',
+            en: 'Project Lead & Narrative Producer (Non-Profit)',
             fr: 'Chef de Projet & Production Narrative (Associatif)',
             jp: 'プロジェクトリーダー・ナラティブ制作（非営利団体）',
         },

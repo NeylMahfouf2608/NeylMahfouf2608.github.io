@@ -1,5 +1,4 @@
-# Portfolio 
-Neyl Mahfouf
+# Portfolio — Neyl Mahfouf
 
 Architecture statique modulaire (zéro bundler, zéro `node_modules`) avec pipeline **WebGL2** maison pour les shaders GLSL ES 3.00.
 
